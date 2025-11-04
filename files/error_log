@@ -1,0 +1,5 @@
+[09-Apr-2025 15:19:56 Europe/Riga] PHP Fatal error:  Uncaught Error: Class 'SMTP' not found in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/files/mail.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/files/mail.php on line 14
+[09-Apr-2025 15:38:17 Europe/Riga] PHP Parse error:  syntax error, unexpected '$mail' (T_VARIABLE) in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/files/mail.php on line 18

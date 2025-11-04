@@ -1,0 +1,70 @@
+[01-Apr-2025 09:14:41 Europe/Riga] PHP Warning:  Use of undefined constant id - assumed 'id' (this will throw an Error in a future version of PHP) in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 28
+[01-Apr-2025 09:14:41 Europe/Riga] PHP Warning:  Use of undefined constant id - assumed 'id' (this will throw an Error in a future version of PHP) in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 28
+[01-Apr-2025 09:14:41 Europe/Riga] PHP Warning:  Use of undefined constant id - assumed 'id' (this will throw an Error in a future version of PHP) in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 29
+[01-Apr-2025 09:14:41 Europe/Riga] PHP Notice:  Undefined variable: savienojums in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 30
+[01-Apr-2025 09:14:41 Europe/Riga] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 30
+[08-Apr-2025 08:04:33 Europe/Riga] PHP Warning:  Use of undefined constant id - assumed 'id' (this will throw an Error in a future version of PHP) in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 28
+[08-Apr-2025 08:04:33 Europe/Riga] PHP Warning:  Use of undefined constant id - assumed 'id' (this will throw an Error in a future version of PHP) in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 28
+[08-Apr-2025 08:04:33 Europe/Riga] PHP Warning:  Use of undefined constant id - assumed 'id' (this will throw an Error in a future version of PHP) in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 29
+[08-Apr-2025 08:04:33 Europe/Riga] PHP Notice:  Undefined variable: savienojums in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 30
+[08-Apr-2025 08:04:33 Europe/Riga] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 30
+[08-Apr-2025 08:08:12 Europe/Riga] PHP Warning:  Use of undefined constant id - assumed 'id' (this will throw an Error in a future version of PHP) in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 28
+[08-Apr-2025 08:08:12 Europe/Riga] PHP Warning:  Use of undefined constant id - assumed 'id' (this will throw an Error in a future version of PHP) in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 28
+[08-Apr-2025 08:08:12 Europe/Riga] PHP Warning:  Use of undefined constant id - assumed 'id' (this will throw an Error in a future version of PHP) in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 29
+[08-Apr-2025 08:08:12 Europe/Riga] PHP Notice:  Undefined variable: savienojums in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 30
+[08-Apr-2025 08:08:12 Europe/Riga] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 30
+[08-Apr-2025 08:12:50 Europe/Riga] PHP Warning:  Use of undefined constant id - assumed 'id' (this will throw an Error in a future version of PHP) in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 28
+[08-Apr-2025 08:12:50 Europe/Riga] PHP Warning:  Use of undefined constant id - assumed 'id' (this will throw an Error in a future version of PHP) in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 28
+[08-Apr-2025 08:12:50 Europe/Riga] PHP Warning:  Use of undefined constant id - assumed 'id' (this will throw an Error in a future version of PHP) in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 29
+[08-Apr-2025 08:12:50 Europe/Riga] PHP Notice:  Undefined variable: savienojums in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 30
+[08-Apr-2025 08:12:50 Europe/Riga] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 30
+[08-Apr-2025 08:15:22 Europe/Riga] PHP Parse error:  syntax error, unexpected ')' in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 42
+[08-Apr-2025 08:19:00 Europe/Riga] PHP Parse error:  syntax error, unexpected '}' in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 45
+[08-Apr-2025 08:19:50 Europe/Riga] PHP Notice:  Undefined variable: spec_nosaukums in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 48
+[08-Apr-2025 08:20:16 Europe/Riga] PHP Notice:  Undefined variable: spec_nosaukums in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 48
+[08-Apr-2025 08:21:33 Europe/Riga] PHP Notice:  Undefined variable: spec_nosaukums in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 49
+[08-Apr-2025 08:22:23 Europe/Riga] PHP Notice:  Undefined variable: spec_nosaukums in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 48
+[08-Apr-2025 08:24:10 Europe/Riga] PHP Notice:  Undefined variable: spec_nosaukums in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 48
+[09-Apr-2025 13:23:20 Europe/Riga] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php:60
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 60
+[09-Apr-2025 13:23:51 Europe/Riga] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php:60
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 60
+[09-Apr-2025 13:25:01 Europe/Riga] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php:60
+Stack trace:
+#0 {main}
+  thrown in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 60
+[09-Apr-2025 13:31:10 Europe/Riga] PHP Notice:  Trying to access array offset on value of type null in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 37
+[09-Apr-2025 13:39:58 Europe/Riga] PHP Notice:  Trying to access array offset on value of type null in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 37
+[09-Apr-2025 14:00:52 Europe/Riga] PHP Notice:  Undefined index: pazinojums in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/index.php on line 176
+[09-Apr-2025 14:03:54 Europe/Riga] PHP Notice:  Trying to access array offset on value of type null in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 39
+[09-Apr-2025 14:12:18 Europe/Riga] PHP Notice:  Trying to access array offset on value of type null in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 39
+[09-Apr-2025 14:16:25 Europe/Riga] PHP Parse error:  syntax error, unexpected '}', expecting ';' in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/index.php on line 185
+[09-Apr-2025 14:16:48 Europe/Riga] PHP Notice:  Trying to access array offset on value of type null in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 39
+[09-Apr-2025 14:30:53 Europe/Riga] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 65
+[09-Apr-2025 14:30:53 Europe/Riga] PHP Notice:  Undefined variable: obligatie_ievadlauki in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 67
+[09-Apr-2025 14:30:53 Europe/Riga] PHP Warning:  in_array() expects parameter 2 to be array, null given in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 67
+[09-Apr-2025 14:31:28 Europe/Riga] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 65
+[09-Apr-2025 14:31:28 Europe/Riga] PHP Notice:  Undefined variable: obligatie_ievadlauki in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 67
+[09-Apr-2025 14:31:28 Europe/Riga] PHP Warning:  in_array() expects parameter 2 to be array, null given in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 67
+[09-Apr-2025 14:32:46 Europe/Riga] PHP Notice:  Undefined variable: obligatie_ievadlauki in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 67
+[09-Apr-2025 14:32:46 Europe/Riga] PHP Warning:  in_array() expects parameter 2 to be array, null given in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 67
+[09-Apr-2025 14:36:02 Europe/Riga] PHP Notice:  Undefined variable: obligatie_ievadlauki in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 68
+[09-Apr-2025 14:36:02 Europe/Riga] PHP Warning:  in_array() expects parameter 2 to be array, null given in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 68
+[15-Apr-2025 12:02:40 Europe/Riga] PHP Notice:  Undefined variable: obligatie_ievadlauki in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 68
+[15-Apr-2025 12:02:40 Europe/Riga] PHP Warning:  in_array() expects parameter 2 to be array, null given in /home/grobina1/public_html/3pt/fedotova/uznemsana_lalkalal/pieteikums.php on line 68

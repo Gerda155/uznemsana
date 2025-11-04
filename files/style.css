@@ -1,0 +1,735 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+:root{
+    --main: #024281;
+    --dark: #555;
+    --light: #888;
+    --bg: #e8f1fa;
+    --border: .1rem solid rgba(0,0,0,8%);
+    --box-shadow: 0 .5rem 1rem rgba(0,0,0,8%);
+}
+
+*{
+    font-family: 'Nunito', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    transition: all .2s linear;
+    border-radius: .5rem;
+}
+
+*::selection{
+    background: var(--main);
+    color: #fff;
+}
+
+html{
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+}
+
+html::-webkit-scrollbar{
+    width: .7rem;
+}
+
+html::-webkit-scrollbar-track{
+    background: var(--light);
+}
+
+html::-webkit-scrollbar-thumb{
+    background: var(--main);
+    border-radius: .5rem;
+}
+
+header{
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1;
+    background: #fff;
+    box-shadow: var(--box-shadow);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.5rem 8%;
+}
+
+header .logo{
+    font-size: 1.5rem;
+    color: var(--dark);
+    font-weight: 600;
+}
+
+header nav a{
+    font-size: 1rem;
+    color: var(--light);
+    padding: .5rem;
+}
+
+header nav a:hover{
+    background: var(--bg);
+}
+
+header nav .current{
+    font-weight: 600;
+    background: var(--bg);
+    color: var(--main);
+}
+
+#menu-btn{
+    font-size: 1.5rem;
+    background: var(--bg);
+    color: var(--main);
+    padding: 1rem;
+    display: none;
+}
+
+#menu-btn:hover{
+    cursor: pointer;
+    background: var(--main);
+    color: #fff;
+}
+
+section{
+    padding: 2rem 8%;
+}
+
+.flex-row{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.flex-row .content{
+    flex: 1 1 27rem;
+}
+
+.flex-row .content p{
+    font-size: 1rem;
+    color: var(--light);
+    line-height: 2;
+}
+
+.flex-row .image{
+    flex: 1 1 22rem;
+}
+
+.flex-row .image img{
+    width: 100%;
+}
+
+h1{
+    text-align: center;
+    font-size: 2.3rem;
+    color: var(--dark);
+    padding-bottom: 1.5rem;
+}
+
+h1 span{
+    color: var(--main);
+    background: var(--bg);
+    padding: 0 1rem;
+}
+
+#sakums h1{
+    text-align: left;
+}
+
+#sakums{
+    background: linear-gradient(to right, #ddedfe, #fafcfe);
+}
+
+.btn{
+    display: inline-block;
+    margin-top: 1rem;
+    font-size: 1rem;
+    background: var(--main);
+    color: #fff;
+    box-shadow: var(--box-shadow);
+    padding: .5rem 2rem;
+}
+
+.btn:hover{
+    cursor: pointer;
+    background: var(--dark);
+}
+
+.btn-sm{
+    margin: 0;
+    padding: .3rem 1rem;
+    font-size: .8rem;
+}
+
+.box-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(25rem, 1fr));
+    gap: 1rem;
+}
+
+#specialitates .box{
+    text-align: center;
+    border: var(--border);
+    box-shadow: var(--box-shadow);
+    padding: 1rem;
+}
+
+#specialitates .box img{
+    width: 100%;
+    height: 20rem;
+}
+
+#specialitates .box h3{
+    color: var(--dark);
+    font-size: 1.5rem;
+    padding-top: 1.5rem;
+}
+
+#specialitates .box p{
+    color: var(--light);
+    font-size: 1rem;
+    padding: 1rem 0;
+    line-height: 1.8;
+}
+
+#informacija h2{
+    color: var(--dark);
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+}
+
+#informacija .icons-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding-top: 2rem;
+}
+
+#informacija .icon{
+    flex: 1 1 10rem;
+    border: var(--border);
+    padding: 1rem;
+    text-align: center;
+}
+
+#informacija .icon i{
+    background: var(--bg);
+    color: var(--main);
+    border-radius: 50%;
+    width: 3rem;
+    height: 3rem;
+    line-height: 3rem;
+    font-size: 1rem;
+}
+
+#informacija .icon h4{
+    color: var(--light);
+    font-size: 1rem;
+    margin-top: 1rem;
+}
+
+#iepazisti .box{
+    height: 20rem;
+    box-shadow: var(--box-shadow);
+    position: relative;
+}
+
+#iepazisti .box img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#iepazisti .box .content{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-flow: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+}
+
+#iepazisti .box:hover .content{
+    opacity: 1;
+}
+
+#iepazisti .box .content h3{
+    font-size: 1.5rem;
+    padding-bottom: .5rem;
+    color: var(--dark);
+}
+
+#iepazisti .box .content p{
+    font-size: 1rem;
+    color: var(--light);
+}
+
+#iepazisti .box::before{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    content: '';
+    background: rgba(255,255,255,80%);
+    transition: .4s linear;
+    clip-path: circle(0% at 0 0); /* aplīša izmērs | x pozīcija | y pozīcija */
+}
+
+#iepazisti .box:hover::before{
+    clip-path: circle(100%);
+}
+
+#kontakti .contact-box{
+    padding: 2rem;
+    text-align: center;
+    border: var(--border);
+    box-shadow: var(--box-shadow);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+#kontakti .contact-box i{
+    height: 4rem;
+    width: 4rem;
+    line-height: 4rem;
+    font-size: 1.5rem;
+    color: var(--main);
+    background: var(--bg);
+    border-radius: 50%;
+}
+
+#kontakti .contact-box h3{
+    color: var(--dark);
+    padding: 1rem 0;
+    font-size: 1.5rem;
+}
+
+#kontakti .contact-box p{
+    color: var(--light);
+    line-height: 1.8;
+    font-size: 1.2rem;
+}
+
+#kontakti .row{
+    margin-top: 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+#kontakti .map, #kontakti form{
+    flex: 1 1 30rem;
+    width: 100%;
+    padding: 1rem;
+    border: var(--border);
+    box-shadow: var(--box-shadow);
+}
+
+#kontakti .row form .btn:hover{
+    background: var(--dark);
+}
+
+footer{
+    background: var(--bg);
+    color: var(--dark);
+    text-align: center;
+    padding: 2rem;
+    margin-top: 2rem;
+    font-size: 1.3rem;
+}
+
+/* Pieteikumu sadaļa: */
+
+#pieteiksanas{
+    max-width: 56rem;
+    margin: 2rem auto;
+    padding: 2rem 0;
+}
+
+#pieteiksanas form{
+    margin: 1rem;
+    padding: 1rem;
+    border: var(--border);
+    box-shadow: var(--box-shadow);
+}
+
+#pieteiksanas .inputs{
+    display: grid;
+    grid-template-columns: 35% 65%;
+    align-items: center;
+}
+
+#pieteiksanas label{
+    text-align: right;
+    font-size: 1rem;
+    margin-right: 1rem;
+}
+
+#pieteiksanas .btn{
+    width: 100%;
+}
+
+input, textarea{
+    font-size: 1rem;
+    background: #f7f7f7;
+    border: var(--border);
+    color: var(--dark);
+    margin: .3rem 0;
+    padding: .7rem;
+    width: 100%;
+}
+
+form textarea{
+    height: 12rem;
+    resize: none;
+}
+
+input:focus, textarea:focus{
+    background: var(--bg);
+}
+
+/* Paziņojumi: */
+
+.notification{
+    position: fixed;
+    inset: 0; /* top: 0; bottom: 0; left: 0; right: 0; */
+    background: rgba(0,0,0,50%);
+    border-radius: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+}
+
+.notification .box{
+    max-width: 50rem;
+    background: var(--bg);
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin: 1rem;
+}
+
+/* Admin daļa: */
+
+.admin .kopsavilkums{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.admin .info-box{
+    border: var(--border);
+    box-shadow: var(--box-shadow);
+    text-align: center;
+    padding: 1rem 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.admin .info-box span{
+    width: 4rem;
+    height: 4rem;
+    font-size: 2rem;
+    background: var(--bg);
+    color: var(--main);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 .5rem;
+}
+
+.admin .info-box h3{
+    color: var(--dark);
+    font-size: 1rem;
+    padding: .5rem 0;
+}
+
+.admin .info-box p{
+    color: var(--light);
+    font-size: .8rem;
+}
+
+.admin .row{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.admin .row .info{
+    flex: 1 1 25rem;
+    border: var(--border);
+    box-shadow: var(--box-shadow);
+}
+
+.admin .row .info-sm{
+    flex: 1 1 10rem;
+}
+
+.head-info{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f8f8f8;
+    color: var(--dark);
+    padding: 1rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border-bottom: .1rem solid #ddd;
+}
+
+.head-color{
+    background: var(--bg);
+}
+
+table{
+    font-size: .8rem;
+    width: 100%;
+    padding: .5rem;
+}
+
+th, td{
+    text-align: center;
+    height: 3rem;
+    border-radius: .3rem;
+}
+
+tr{
+    background: #fafafa;
+}
+
+tr:hover{
+    background: var(--bg);
+}
+
+th{
+    color: var(--dark);
+}
+
+/* Login daļa (alternatīvs noformējums): */
+.login-container{
+    background: var(--bg);
+    width: 100%;
+    height: 100dvh;
+    border-radius: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box{
+    background: #f7f7f7;
+    max-width: 30rem;
+    margin: 1rem;
+    padding: 3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box p{
+    text-align: center;
+    color: #880000;
+    margin-bottom: 1rem;
+}
+
+.login-box img{
+    width: 50%;
+    display: block;
+    margin: 0 auto;
+}
+
+.login-box .btn{
+    width: 100%;
+}
+
+.adminTabula{
+    width: 100%;
+    table-layout: fixed;
+}
+
+.value{
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+select{
+    height: 2.5rem;
+    border: var(--border);
+    box-shadow: var(--box-shadow);
+    margin: 1rem 0;
+}
+
+.teksts_poga{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+table img{
+    width: 10rem;
+}
+
+table .btn{
+    margin: 2rem;
+}
+
+.lauks{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: var(--border);
+    padding: 0 5rem;
+}
+
+.lauks label{
+    width: 30rem;
+}
+
+#pievienot{
+    width: 99%;
+    margin: .5rem;
+}
+
+.pagination {
+    margin-top: 15px;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.pagination a {
+    display: inline-block;
+    padding: 8px 12px;
+    margin: 0 3px;
+    border: 1px solid #ccc;
+    color: #333;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.pagination a.active {
+    background-color: var(--main);
+    color: white;
+    border-color: #ddd;
+}
+
+.pagination a:hover {
+    background-color: #ddd;
+}
+
+.filter-form {
+    margin: 15px;
+    width: 30%;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.paga{
+    display: flex;
+}
+
+.filter-form input {
+    padding: 6px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    margin-right: 2rem;
+}
+
+.filter-form button, .filter-form .reset-btn {
+    padding: 6px 12px;
+    border-radius: 4px;
+    background-color: var(--main);
+    color: white;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.filter-form a {
+    padding: 6px 12px;
+    border: 1px solid #ccc;
+    color: #333;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+@media (max-width: 1478px){
+    html{
+        font-size: 85%;
+    }
+}
+
+@media (max-width: 900px){
+    html{
+        font-size: 80%;
+    }
+}
+
+@media (max-width: 768px){
+    #menu-btn{
+        display: block;
+    }
+
+    header nav{
+        position: absolute;
+        top: 115%;
+        right: 2rem;
+        background: #fff;
+        box-shadow: var(--box-shadow);
+        border: var(--border);
+        width: 25rem;
+        transform: scale(0);
+        opacity: 0;
+        transform-origin: top right;
+    }
+
+    header nav.active{
+        transform: scale(1);
+        opacity: 1;
+    }
+
+    header nav a{
+        font-size: 1.3rem;
+        display: block;
+        padding: 1rem;
+        margin: 1rem;
+    }
+
+    #sakums{
+        flex-direction: column-reverse;
+    }
+
+    #sakums h1{
+        text-align: center;
+    }
+
+    .btn{
+        width: 100%;
+        text-align: center;
+    }
+
+    .adminTabula tr > *:nth-child(4),
+    .adminTabula tr > *:nth-child(5),
+    .adminTabula tr > *:nth-child(6),
+    .adminTabula tr > *:nth-child(7){ /* paslēpj konkrētās kolonnas tabulā */
+        display: none;
+    }
+
+    .adminTabula .btn{
+        width: min-content;
+    }
+}
